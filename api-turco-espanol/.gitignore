@@ -4,6 +4,24 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+# Base de datos de desarrollo
+/data/
+*.mv.db
+*.trace.db
+*.lock.db
+*.temp.db
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.jks
+*.p12
+*.key
+
 ### STS ###
 .apt_generated
 .classpath
